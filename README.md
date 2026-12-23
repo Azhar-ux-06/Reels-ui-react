@@ -1,4 +1,4 @@
-# Reelspace — React Short-Video Feed
+# Reels UI — React Short-Video Feed
 
 A responsive short-video feed application built with React and Vite.
 
