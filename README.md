@@ -1,35 +1,91 @@
-# Reels UI Clone (React)
+# Reelspace — React Short-Video Feed
 
-An Instagram Reels-style UI, rebuilt in React. Started as a frontend
-practice project (learned the base layout/interaction ideas from a
-YouTube tutorial), then rebuilt with React and extended with the
-following:
+A responsive short-video feed application built with React and Vite.
 
-## What's different from the original vanilla JS version
-- Rebuilt entirely in **React** — component structure (`ReelCard`),
-  state managed with `useState` instead of direct DOM manipulation
-- **Auto-play/pause on scroll** using `IntersectionObserver` — video
-  only plays when it's actually in view
-- **Per-reel state** for like/save/follow/mute handled through props
-  and state lifting, not global variables
+Reelspace demonstrates component-based UI development, interactive video controls, scroll-aware playback and responsive web design.
 
 ## Features
-- Like / Unlike (with live count)
-- Follow / Unfollow
-- Save / Unsave
-- Mute / Unmute toggle
-- Snap scrolling
-- Scroll-based autoplay
+
+- Responsive desktop and mobile layouts
+- Automatic video playback on scroll
+- Automatic pause when reels leave the viewport
+- Manual play and pause controls
+- Mute and unmute functionality
+- Like and unlike reels
+- Save and unsave reels
+- Follow and unfollow creators
+- Share functionality
+- Saved reels section
+- Responsive navigation
+- Accessible interaction controls
 
 ## Tech Stack
-React, Vite, CSS
 
-## Setup
-```
-npm install
-npm run dev
-```
+- React 18
+- JavaScript
+- Vite
+- CSS
+- Intersection Observer API
+- Web Share API
 
-## Still to add
-- Unit tests (Jest/React Testing Library)
-- Real video upload/backend instead of static sample clips
+## Installation
+
+Clone the repository:
+
+    git clone https://github.com/Azhar-ux-06/Reels-ui-react.git
+
+Navigate to the project:
+
+    cd Reels-ui-react
+
+Install dependencies:
+
+    npm install
+
+Start development server:
+
+    npm run dev
+
+## Production Build
+
+    npm run build
+
+Preview production build:
+
+    npm run preview
+
+## Project Structure
+
+    src/
+    ├── components/
+    │   └── ReelCard.jsx
+    ├── App.jsx
+    ├── App.css
+    └── main.jsx
+
+## Video Configuration
+
+Sample videos are provided through public video URLs.
+
+You can replace them with your own MP4 files by updating the videoUrl property in App.jsx.
+
+For example:
+
+    videoUrl: "/videos/my-reel.mp4"
+
+## Future Improvements
+
+- User authentication
+- Backend integration
+- Persistent likes and saved reels
+- Comments functionality
+- Video upload functionality
+- User profiles
+- Real-time engagement data
+
+## Developer
+
+Azhar Sheikh
+
+GitHub:
+https://github.com/Azhar-ux-06
